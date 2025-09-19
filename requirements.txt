@@ -1,0 +1,4 @@
+# No external dependencies for these basic placeholder scripts.
+# Add any future dependencies here, e.g.:
+# psutil (for system info)
+# python-wmi (for Windows WMI interactions)
